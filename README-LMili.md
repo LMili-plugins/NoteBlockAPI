@@ -37,9 +37,3 @@ LICENSE 与署名保留原样。本目录是 LMili 适配副本，未推送。
   上会长期占一个统一调度 worker；每首正在播放的歌一个。
 - bStats（Metrics）内部自带线程/定时器，属第三方库行为，未改。
 
-## 构建
-
-JDK 25 + Maven：`mvn -DskipTests package`（或 `./mvnw`）。
-验证记录（2026-12-26）：本机 Maven 经代理拉 Central 挂死，改用 javac
-整树验证：63 个源文件对 paper-api 1.20.4 + lmili-api 26.2-R0.3 +
-bstats 3.0.0 `--release 17` 编译通过（仅上游原有 deprecation 警告）。
