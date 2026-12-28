@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # pom compiler target: Java 17 (maven.compiler.source/target 17); single-module shaded jar.
       # JDK 25 is required to compile against lmili-api (class file version 69),
