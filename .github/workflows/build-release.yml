@@ -24,7 +24,7 @@ jobs:
       # JDK 25 is required to compile against lmili-api (class file version 69),
       # even though the pom bytecode target is lower.
       - name: Set up JDK 25
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '25'
